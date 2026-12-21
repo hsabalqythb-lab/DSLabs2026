@@ -10,6 +10,7 @@ public class Main {
         slist.addLast("Reem");
         slist.addLast("Somaya");
         slist.addFirst("Sameera");
+
         slist.removeLast();
         slist.display();
         // slist.removeFirst();
